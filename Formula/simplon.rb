@@ -3,8 +3,8 @@ class Simplon < Formula
 
   desc "Delivery orchestrator for any software component that follows a CI/CD flow"
   homepage "https://github.com/marcozwyssig/simplon"
-  url "https://files.pythonhosted.org/packages/a5/c2/048e4c38e61d98fbaca8992dfbd47209817f1f34b9181e4114273ce8810f/simplon-0.53.0-py3-none-any.whl", using: :nounzip
-  sha256 "04e05c11d57c78893db630d275f4f0d069fa6156126644cefab2136b640c74d9"
+  url "https://files.pythonhosted.org/packages/14/50/ae186dfcd8d3e43c5a09272f5f92510039346bf54472a822e3569e0bd90b/simplon-0.54.0-py3-none-any.whl", using: :nounzip
+  sha256 "db612d37315c34508bfdbdf37b55bd41306f6816cdd8a9f51dd6f23170dd12bf"
   license "MIT"
 
   depends_on "cryptography"
@@ -29,8 +29,8 @@ class Simplon < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz"
-    sha256 "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"
+    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
+    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
   end
 
   resource "jinja2" do
@@ -64,13 +64,13 @@ class Simplon < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/d6/96/549558270586699a271a18b1111482dc3fc39baa0ef61d183e230d2c961d/platformdirs-4.14.9.tar.gz"
-    sha256 "c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d"
+    url "https://files.pythonhosted.org/packages/d5/be/01f40680d6981259c43e296bcd52145da40fdeca1899878df8c744165430/platformdirs-4.14.10.tar.gz"
+    sha256 "4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"
   end
 
   resource "pygithub" do
-    url "https://files.pythonhosted.org/packages/e1/9b/195603d5371861005a3467c5e4afd02fd0698795a2aa36dc41498b9d879d/pygithub-2.10.0.tar.gz"
-    sha256 "90ff24ef1cd1bd57124c2a3869cafee9d7b066909129ecdaba2c2d1903bc118d"
+    url "https://files.pythonhosted.org/packages/0c/05/8a1fdca6d82153ef578f615248d31fb0d723af9a1a35c0ec9c5a93e26a8d/pygithub-2.11.0.tar.gz"
+    sha256 "84b8c0d7adcf3097d314f6bd1859621c24f1950199574840705fdb957ad9ca10"
   end
 
   resource "pygments" do
