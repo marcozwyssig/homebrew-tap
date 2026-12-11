@@ -3,8 +3,8 @@ class Simplon < Formula
 
   desc "Delivery orchestrator for any software component that follows a CI/CD flow"
   homepage "https://github.com/marcozwyssig/simplon"
-  url "https://files.pythonhosted.org/packages/25/75/e90e32a9998bd53579ea11411742f224601f7a57f2f607846a0bcf24407d/simplon-0.56.0-py3-none-any.whl", using: :nounzip
-  sha256 "adf9233561a32cb763b6b0fa4436d2a4649b3d0cd3d99765405f399607bd2d82"
+  url "https://files.pythonhosted.org/packages/66/3d/31ef67e6ea94e3496228886bbed46d304478551308e1f9b25946b15ad750/simplon-0.57.0-py3-none-any.whl", using: :nounzip
+  sha256 "9a6cf5c7adb774868090c5ef8c5381445739009dd2f42f290f8246b89c433904"
   license "MIT"
 
   depends_on "cryptography"
@@ -29,8 +29,8 @@ class Simplon < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "jinja2" do
