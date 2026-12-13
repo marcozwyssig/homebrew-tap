@@ -3,8 +3,8 @@ class Simplon < Formula
 
   desc "Delivery orchestrator for any software component that follows a CI/CD flow"
   homepage "https://github.com/marcozwyssig/simplon"
-  url "https://files.pythonhosted.org/packages/84/ff/e15cfe8819a6019c574af099c5b6387a91f2dbf28d75baf67afe42ba292e/simplon-0.61.1-py3-none-any.whl", using: :nounzip
-  sha256 "f56354bf5843cb9175b8e6fd0507859c89c887325b150c47716029339824b28b"
+  url "https://files.pythonhosted.org/packages/69/e3/23465350b099f816c05ffe34f523120f5f12a82c81780c459576f34c5ee0/simplon-0.62.0-py3-none-any.whl", using: :nounzip
+  sha256 "00323e2acf7bf9ba3a7b4870078f01974706e54a54e9f358bc29bb161d77567b"
   license "MIT"
 
   depends_on "cryptography"
@@ -39,8 +39,8 @@ class Simplon < Formula
   end
 
   resource "linkify-it-py" do
-    url "https://files.pythonhosted.org/packages/45/98/7a1a5f31fd5c7ba93e963b168e244b8e3dd705b3d2a718e3c3307583bf57/linkify_it_py-2.2.0.tar.gz"
-    sha256 "907acd2d17ac1fbb9ddb62c8957ccbd6158cac602231a15c3b0cd1e215f03cee"
+    url "https://files.pythonhosted.org/packages/54/c2/2333d600ed21d2c2f04a829b5591c787bb86a7f3e1ad88ebf5f1c89dc77e/linkify_it_py-2.2.1.tar.gz"
+    sha256 "76dbb86d1bc02155169817394dd69a10ea62629f60be8b95070b706c6f36173e"
   end
 
   resource "markdown-it-py" do
