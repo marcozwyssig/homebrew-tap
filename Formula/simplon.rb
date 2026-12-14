@@ -3,8 +3,8 @@ class Simplon < Formula
 
   desc "Delivery orchestrator for any software component that follows a CI/CD flow"
   homepage "https://github.com/marcozwyssig/simplon"
-  url "https://files.pythonhosted.org/packages/0e/48/9dce6566a401a9d0210f64d9495129d8e451f59ebee4593743e211f7ca7f/simplon-0.64.1-py3-none-any.whl", using: :nounzip
-  sha256 "42b92dec777d311b2429c0ed925752f45a1c5cae030e2b09fac96ab348959a1d"
+  url "https://files.pythonhosted.org/packages/55/0f/d8eae101cfe6122124c513b4f9ace5ead0c126896eafc200faecd8c0e696/simplon-0.65.0-py3-none-any.whl", using: :nounzip
+  sha256 "418ba434fad7361de2b154a4dd021dd1ad5bd27be0544f7bc431898002c5a12d"
   license "MIT"
 
   depends_on "cryptography"
@@ -64,8 +64,8 @@ class Simplon < Formula
   end
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/d5/be/01f40680d6981259c43e296bcd52145da40fdeca1899878df8c744165430/platformdirs-4.14.10.tar.gz"
-    sha256 "4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"
+    url "https://files.pythonhosted.org/packages/f3/8e/b120869a9fe1c7c171c924d51c0694b81d545c0eff4167d28729454956c7/platformdirs-4.15.0.tar.gz"
+    sha256 "9eec30ef2018b9ce6c5644a64c9d87b3dbc2329dd759747bc61e5683238971c4"
   end
 
   resource "pygithub" do
