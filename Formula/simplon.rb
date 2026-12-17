@@ -3,8 +3,8 @@ class Simplon < Formula
 
   desc "Delivery orchestrator for any software component that follows a CI/CD flow"
   homepage "https://github.com/marcozwyssig/simplon"
-  url "https://files.pythonhosted.org/packages/af/0a/5b00ef61795c292422b0c58e2c301e3ec96bb7012f14e32eee8e3574202f/simplon-0.67.0-py3-none-any.whl", using: :nounzip
-  sha256 "89c1734bb164ec5d82099a85f630c9fc5320363ee184d8cb14991f9e949dee5e"
+  url "https://files.pythonhosted.org/packages/d6/f2/05aaff64228af84453cd7f71c75d5834c0af801b88f50311e4a5a404e99c/simplon-0.68.0-py3-none-any.whl", using: :nounzip
+  sha256 "6306dcdd406e32142e1e191e4699f8cc21051f19724e67042f96d28cfe1b2c6a"
   license "MIT"
 
   depends_on "cryptography"
@@ -54,8 +54,8 @@ class Simplon < Formula
   end
 
   resource "mdit-py-plugins" do
-    url "https://files.pythonhosted.org/packages/ad/a4/77a4e1be19fd9b08993c76d5e54979ac836b327754f1f5fecfed1b56cc67/mdit_py_plugins-0.7.0.tar.gz"
-    sha256 "26d2179227aaf4d1dc7acffe7a738cbd15cade6b5a61cff0a2cbf9fed93efede"
+    url "https://files.pythonhosted.org/packages/29/89/fdbd5e6b47375564709eacb00d1c546e5f707d2a4e834e40ba8e7f77460d/mdit_py_plugins-0.8.0.tar.gz"
+    sha256 "7a6e8cfb7e01906ea60ac6d81b2375090a06e32484fcf2f6aa55dd56b00c3c26"
   end
 
   resource "mdurl" do
