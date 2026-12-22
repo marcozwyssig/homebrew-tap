@@ -3,8 +3,8 @@ class Simplon < Formula
 
   desc "Delivery orchestrator for any software component that follows a CI/CD flow"
   homepage "https://github.com/marcozwyssig/simplon"
-  url "https://files.pythonhosted.org/packages/31/16/935363d7d3333c9b0450725f274c1c8fa7f41ad60dad5bcb59bd4bc45cf9/simplon-0.75.0-py3-none-any.whl", using: :nounzip
-  sha256 "07ce575a1d4331c651a34ece32c64cbb1933be499c877e7fbeb889b2226728d6"
+  url "https://files.pythonhosted.org/packages/d1/0d/45ae3cf9475e9f79cc037f86da6c7537076e8b8351d363cbfe56096cf5db/simplon-0.75.1-py3-none-any.whl", using: :nounzip
+  sha256 "4b02fbddb5695c596c0b9c446cef323a9948c86799d4a2308fe144463b4a43a9"
   license "MIT"
 
   depends_on "cryptography"
@@ -74,8 +74,8 @@ class Simplon < Formula
   end
 
   resource "pygments" do
-    url "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz"
-    sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
+    url "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz"
+    sha256 "53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d"
   end
 
   resource "pyjwt" do
