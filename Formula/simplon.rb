@@ -3,8 +3,8 @@ class Simplon < Formula
 
   desc "Delivery orchestrator for any software component that follows a CI/CD flow"
   homepage "https://github.com/marcozwyssig/simplon"
-  url "https://files.pythonhosted.org/packages/ff/fe/08f563b01238dc48e98a64f30c8d8b95695a3193ac9e357a3af667df0440/simplon-0.81.0-py3-none-any.whl", using: :nounzip
-  sha256 "b3e6e65d7f91ae1915fd1870ead5b374682ff5047396aa3ae6af8bb063dd7af2"
+  url "https://files.pythonhosted.org/packages/74/7e/efda93328fce413c55f733f82b8efbc7ca0ecec3184b151883295405f618/simplon-0.82.0-py3-none-any.whl", using: :nounzip
+  sha256 "75fa729ab382bbbee0afc247aef4e71708541f1e6368a8302c78eb793c5f6578"
   license "MIT"
 
   depends_on "cryptography"
